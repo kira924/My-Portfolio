@@ -190,6 +190,23 @@
     }
     .top-btn.show{opacity:1; transform:none; pointer-events:auto;}
     .sr-only{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0;}
+    
+    html, body {
+  height: 100%;
+  overflow: initial !important; 
+}
+
+.hero {
+  min-height: 100vh !important; 
+  padding-top: 0 !important; 
+  margin-top: -60px; 
+  padding-bottom: 0 !important;
+}
+
+.hero > div {
+  align-self: center;
+}
+
   </style>
 </head>
 <body>
@@ -256,7 +273,8 @@
           </span>
         </h1>
         
-        <p>Guesswork wastes opportunities — I use AI and data science to give companies the insights they need to stay ahead of competitors.</p>
+        <p>Guesswork wastes opportunities — I use AI and data science to give 
+          companies the insights they need to stay ahead of competitors.</p>
         
         <div class="cta">
           <a class="btn primary" href="#projects" style="padding: 1rem 1.8rem; font-size: 1rem;">
@@ -520,4 +538,5 @@
   </script>
 </body>
 </html>
+
 
