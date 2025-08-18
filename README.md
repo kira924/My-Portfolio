@@ -6,6 +6,6 @@ The site is hosted with **GitHub Pages** and its only purpose is to showcase my 
 ---
 
 ## 🔗 Live Website
-👉 <a href="https://YOUR_USERNAME.github.io/YOUR_REPO_NAME" target="_blank">View Portfolio</a>
+👉 <a href="https://kira924.github.io/My-Portfolio/" target="_blank">View Portfolio</a>
 
 ---
