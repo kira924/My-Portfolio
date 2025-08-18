@@ -1,0 +1,11 @@
+# 🌐 Portfolio Website
+
+This repository contains my personal **portfolio website**.  
+The site is hosted with **GitHub Pages** and its only purpose is to showcase my projects and skills.  
+
+---
+
+## 🔗 Live Website
+👉 [View Portfolio](https://kira924.github.io/My-Portfolio/)
+
+---
