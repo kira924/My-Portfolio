@@ -207,6 +207,52 @@
   align-self: center;
 }
 
+/* New styles for circular profile image */
+.profile-img-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.profile-img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.03);
+}
+
+.about-img-container {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  border: 1px solid var(--border);
+  position: relative;
+}
+
+.about-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.about-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(45deg, rgba(10,25,47,0.7) 0%, rgba(100,255,218,0.2) 100%);
+  mix-blend-mode: multiply;
+}
+
   </style>
 </head>
 <body>
@@ -286,14 +332,11 @@
         </div>
       </div>
 
-      <div style="display: flex; justify-content: center; position: relative;">
-        <div style="width: 100%; max-width: 500px; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.2); border: 1px solid var(--border);">
-          <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
-               alt="AI and Data Science Illustration" 
-               style="width: 100%; height: auto; display: block; object-fit: cover;"
-               loading="lazy">
-          <div style="position: absolute; inset: 0; background: linear-gradient(45deg, rgba(10,25,47,0.7) 0%, rgba(100,255,218,0.2) 100%); mix-blend-mode: multiply;"></div>
-        </div>
+      <div class="profile-img-container">
+        <img src="me.png" 
+             alt="Khaled Abdulrahman - Data Scientist & ML Engineer" 
+             class="profile-img"
+             loading="lazy">
       </div>
     </section>
 
@@ -318,6 +361,7 @@
               <span class="pill">DEPI (Digital Egyptian Pioneers)</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </section>
@@ -538,6 +582,3 @@
   </script>
 </body>
 </html>
-
-
-
